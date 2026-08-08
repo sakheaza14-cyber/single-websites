@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NO BITCHES? 💀</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* LOADING SCREEN */
+
+#loading {
+    position: fixed;
+    inset: 0;
+    background: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#loading h1 {
+    font-size: 55px;
+    color: red;
+    animation: shake 0.25s infinite;
+}
+
+#loading p {
+    color: #888;
+    margin-top: 15px;
+}
+
+.loader {
+    width: 260px;
+    height: 10px;
+    background: #222;
+    border-radius: 20px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    width: 0;
+    background: red;
+    animation: loading 4s forwards;
+}
+
+@keyframes loading {
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes shake {
+    0% { transform: translateX(-3px); }
+    50% { transform: translateX(3px); }
+    100% { transform: translateX(-3px); }
+}
+
+/* MAIN */
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.warning {
+    color: red;
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 18px;
+}
+
+/* STATUS */
+
+.status {
+    margin: 40px auto;
+    padding: 35px 25px;
+    background: #121212;
+    border: 2px solid red;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255,0,0,0.15);
+}
+
+.status h2 {
+    color: red;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.status p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+    margin: 25px 0 40px;
+}
+
+.card {
+    background: #121212;
+    padding: 25px 10px;
+    border-radius: 15px;
+    border: 1px solid #292929;
+}
+
+.card h3 {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.number {
+    font-size: 32px;
+    font-weight: bold;
+    color: red;
+}
+
+/* FINDINGS */
+
+.findings {
+    text-align: left;
+    background: #111;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+.findings h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.findings p {
+    padding: 10px;
+    color: #bbb;
+}
+
+/* ROAST */
+
+.roast-box {
+    margin-top: 40px;
+    padding: 30px;
+    background: #121212;
+    border-radius: 20px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: red;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ff1744;
+}
+
+#roast {
+    margin-top: 25px;
+    min-height: 35px;
+    color: #ff1744;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 50px;
+    color: #444;
+    font-size: 12px;
+}
+
+.emoji {
+    font-size: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADING -->
+
+<div id="loading">
+
+    <h1>NO BITCHES?</h1>
+
+    <p>Scanning for a relationship...</p>
+
+    <div class="loader">
+        <div class="bar"></div>
+    </div>
+
+</div>
+
+
+<!-- WEBSITE -->
+
+<div class="container">
+
+    <div class="emoji">🚨💀</div>
+
+    <div class="warning">
+        OFFICIAL RELATIONSHIP INVESTIGATION
+    </div>
+
+    <h1>NO BITCHES?</h1>
+
+    <p class="subtitle">
+        We have investigated the situation.
+    </p>
+
+
+    <!-- STATUS -->
+
+    <div class="status">
+
+        <h2>🚨 STATUS: SINGLE 🚨</h2>
+
+        <p>
+            After an extensive investigation involving
+            social media, eyewitness accounts and
+            absolutely no useful evidence...
+        </p>
+
+        <br>
+
+        <p>
+            We regret to announce that the individual
+            viewing this website is currently
+            <strong>SINGLE.</strong>
+        </p>
+
+        <br>
+
+        <p>
+            Our thoughts and prayers are with you
+            during this difficult time. 😭
+        </p>
+
+    </div>
+
+
+    <!-- STATISTICS -->
+
+    <h2>📊 Relationship Statistics</h2>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>RELATIONSHIPS</h3>
+            <div class="number">0</div>
+        </div>
+
+        <div class="card">
+            <h3>DATES THIS YEAR</h3>
+            <div class="number">0</div>
+        </div>
+
+        <div class="card">
+            <h3>TEXTS FROM A CRUSH</h3>
+            <div class="number">404</div>
+        </div>
+
+        <div class="card">
+            <h3>LOVE LIFE</h3>
+            <div class="number">RIP</div>
+        </div>
+
+    </div>
+
+
+    <!-- FINDINGS -->
+
+    <div class="findings">
+
+        <h2>🔎 Investigation Findings</h2>
+
+        <p>❌ Partner detected: NO</p>
+
+        <p>❌ Talking stage detected: NO</p>
+
+        <p>❌ Valentine's Day plans detected: NO</p>
+
+        <p>❌ "My person ❤️" Instagram post detected: NO</p>
+
+        <p>❌ Anniversary pictures detected: NO</p>
+
+        <p>❌ Someone to call at 2AM detected: NO</p>
+
+        <p>✅ Excessive levels of being single detected</p>
+
+    </div>
+
+
+    <!-- ROAST GENERATOR -->
+
+    <div class="roast-box">
+
+        <h2>🔥 Press For A Random Roast</h2>
+
+        <button onclick="roast()">
+            ROAST ME 💀
+        </button>
+
+        <div id="roast"></div>
+
+    </div>
+
+
+    <footer>
+        Department of Relationship Affairs™
+        <br><br>
+        Case status: STILL SINGLE.
+    </footer>
+
+</div>
+
+
+<script>
+
+/* Remove loading screen */
+
+setTimeout(function() {
+
+    document.getElementById("loading").style.opacity = "0";
+
+    setTimeout(function() {
+        document.getElementById("loading").style.display = "none";
+    }, 1000);
+
+}, 4000);
+
+
+/* Random roasts */
+
+function roast() {
+
+    const roasts = [
+
+        "Your soulmate is probably looking for you. Unfortunately, they're taking their time. 💀",
+
+        "Cupid saw the situation and clocked out. 😭",
+
+        "Your love life has been loading since 2007...",
+
+        "At this point, 'single' isn't a relationship status. It's a personality trait. 💀",
+
+        "Even your imaginary relationship is complicated. 😭",
+
+        "Your crush's phone has a better chance of getting a notification than you do. 😂",
+
+        "Valentine's Day is basically just another Tuesday for you. 💀",
+
+        "Your soulmate has successfully avoided you for another year. Congratulations! 🎉",
+
+        "The streets have investigated. The streets have confirmed. You're single. 😭",
+
+        "Your relationship status has remained unchanged since the invention of WiFi. 💀",
+
+        "BREAKING NEWS: Still nobody. More at 11. 🚨",
+
+        "You don't need a dating app. You need divine intervention. 😭"
+
+    ];
+
+    const random =
+        Math.floor(Math.random() * roasts.length);
+
+    document.getElementById("roast").innerText =
+        roasts[random];
+}
+
+</script>
+
+</body>
+</html>
